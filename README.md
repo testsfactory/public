@@ -29,3 +29,4 @@ ds330oauth
 ds331pat
 ds331oauth
 ds332pat
+ds332oauth
